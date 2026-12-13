@@ -62,9 +62,10 @@ public class AllSightEntity extends Monster {
         this.goalSelector.addGoal(1, new WaterAvoidingRandomStrollGoal(this, 0.25f));
 
         //attacks
-        this.goalSelector.addGoal(3, new AllSightShoutAttackGoal(this, 10.0F, 7.0F));
+
         this.goalSelector.addGoal(3, new AllSightAttackGoal(this, 1.0D, true, 7.0F));
-        this.goalSelector.addGoal(4, new AllSightDashAttackGoal(this, 30.0F, 10.0F, 1.5D));
+        this.goalSelector.addGoal(4, new AllSightDashAttackGoal(this, 30.0F, 15.0F, 1.5D));
+        this.goalSelector.addGoal(5, new AllSightShoutAttackGoal(this, 15.0F, 7.0F));
 
     }
 
@@ -206,8 +207,8 @@ public class AllSightEntity extends Monster {
                 .add(Attributes.ARMOR_TOUGHNESS, 0.1f)
                 .add(Attributes.ARMOR, 2.0D)
                 .add(Attributes.ATTACK_DAMAGE, 2F)
-                .add(Attributes.ATTACK_KNOCKBACK, 1F);
-
+                .add(Attributes.ATTACK_KNOCKBACK, 1F)
+                .add(Attributes.ATTACK_SPEED, 0.67D);
     }
 
     @Override
